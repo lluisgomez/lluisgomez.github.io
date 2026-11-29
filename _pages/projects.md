@@ -82,10 +82,10 @@ permalink: /projects/
 
 <details>
   <summary>
-    <strong>COELI-IA</strong> – From Text to Media: A Paradigm Shift in Cultural Heritage Management (2023–2025)<br>
-    <strong>Funding:</strong> INNOTEC R+D Grant (Catalonia) &nbsp; | &nbsp;
-    <strong>Grant ID:</strong> RDECR20/EMT/1791/2021 &nbsp; | &nbsp;
-    <strong>Budget:</strong> €195,530.02<br>
+    <strong>COELI-IA</strong> – From Text to Media: A Paradigm Shift in Cultural Heritage Management (2022–2024)<br>
+    <strong>Funding:</strong> ACCIÓ – INNOTEC 2021 (Catalan Government) &nbsp; | &nbsp;
+    <strong>Grant ID:</strong> ACE034/21/000084 &nbsp; | &nbsp;
+    <strong>Budget:</strong> €195,530.02 (grant: €144,542.99)<br>
     <em style="color: #007acc; cursor: pointer;">More info</em>
   </summary>
   <br>
@@ -102,9 +102,9 @@ permalink: /projects/
   – Fine-tuning of AI models for domain-specific archives<br><br>
 
   <strong>Funding Structure:</strong><br>
-  – Total accepted budget: €195,530.02<br>
-  – CVC share: €84,446.05 (43.19%)<br>
-  – Nubilum SL share: €111,083.98 (56.81%)<br><br>
+  – Total accepted budget: €195,530.02 (total grant: €144,542.99)<br>
+  – CVC share: €84,446.05 budget (43.19%), fully funded (grant: €84,446.05)<br>
+  – Nubilum SL share: €111,083.98 budget (56.81%), grant: €60,096.94<br><br>
 
   <strong>Team:</strong><br>
   – Dr. Lluís Gómez (CVC Lead)  
