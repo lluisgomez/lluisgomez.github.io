@@ -8,6 +8,34 @@ permalink: /projects/
 
 <details>
   <summary>
+    <strong>MINGLE</strong> – Multi-agent Interactions, Norms, and Group Learning Environments (2027–2030)<br>
+    <strong>Funding:</strong> European Union – Horizon Europe (HORIZON-CL4-2026-05, RIA) &nbsp; | &nbsp;
+    <strong>Grant ID:</strong> 101341932 &nbsp; | &nbsp;
+    <strong>Budget:</strong> €18,990,168.75 (CVC: €614,750)<br>
+    <strong>Role:</strong> Research team member<br>
+    <em style="color: #007acc; cursor: pointer;">More info</em>
+  </summary>
+  <br>
+
+  <strong>Coordinated by:</strong> Fondazione Bruno Kessler (Italy), consortium of 30 partners<br>
+  <strong>CVC team:</strong> Dr. Joost van de Weijer (lead) • Dr. Dimosthenis Karatzas • Dr. Ernest Valveny • Dr. Alexandra Gómez-Villa • Dr. Lluis Gomez<br><br>
+
+  <strong>Objective:</strong><br>
+  MINGLE develops the theoretical and methodological foundations to understand, predict, and govern emergent behaviours in multi-agent AI systems, moving towards safe, accountable, and norm-compliant deployment of autonomous AI agents.<br><br>
+
+  <strong>CVC contribution:</strong><br>
+  – Memory-driven lifelong learning for AI agents<br>
+  – Benchmark integration for continual learning and memory in the MINGLE Hub living-lab platform<br><br>
+
+  <strong>Keywords:</strong> Multi-agent Systems, Emergent Behaviour, Social-norm Alignment, Theory of Mind, Continual Learning, Trustworthy AI<br><br>
+
+  <strong>Duration:</strong> 48 months, starting January 2027
+</details>
+
+<hr style="border: 0; border-top: 2px dotted #c9c9c9; margin: 1.25rem 0;">
+
+<details>
+  <summary>
     <strong>InterVisions</strong> – Participatory AI for Intersectional Bias Auditing (2025–2026)  
     <br>
     <strong>Funding:</strong> EU – CERV &nbsp; | &nbsp; 
@@ -36,6 +64,32 @@ permalink: /projects/
 
   <strong>Project Website:</strong>  <a href="https://www.intervisions.eu" target="_blank">https://www.intervisions.eu/</a>
 
+</details>
+
+<hr style="border: 0; border-top: 2px dotted #c9c9c9; margin: 1.25rem 0;">
+
+<details>
+  <summary>
+    <strong>MuDocU</strong> – Multimodal LLMs for Document Understanding (2024–2027)<br>
+    <strong>Funding:</strong> MCIU/AEI/10.13039/501100011033 (Spanish Ministry of Science, Innovation and Universities) &nbsp; | &nbsp;
+    <strong>Budget:</strong> €240,875 (+ €125,500 PhD studentship)<br>
+    <strong>Role:</strong> Research team member<br>
+    <em style="color: #007acc; cursor: pointer;">More info</em>
+  </summary>
+  <br>
+
+  <strong>Principal Investigators:</strong> Dr. Dimosthenis Karatzas and Dr. Ernest Valveny (CVC)<br>
+  <strong>External collaborators:</strong> Prof. C.V. Jawahar • Prof. Yiannis Patras • Prof. Mario Fritz • Prof. Antti Honkela<br><br>
+
+  <strong>Objective:</strong><br>
+  MuDocU aims at advancing basic research in the field of Document Analysis:<br>
+  – Research on Multimodal Large Language Models (MLLMs) for Document Understanding<br>
+  – Dealing with large-scale input (multi-page, multi-document, and large-size documents)<br>
+  – Explainable methods<br>
+  – Privacy guarantees with respect to sensitive information in the training data<br><br>
+
+  <strong>More Info:</strong>
+  <a href="https://www.cvc.uab.es/projects/?id=8634" target="_blank">CVC project page</a>
 </details>
 
 <hr style="border: 0; border-top: 2px dotted #c9c9c9; margin: 1.25rem 0;">
