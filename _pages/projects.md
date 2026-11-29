@@ -188,7 +188,7 @@ permalink: /projects/
   Foundations to understand, predict, and govern emergent behaviours in multi-agent AI systems; CVC contributes memory-driven lifelong learning and continual-learning benchmarks.
 
 - **MuDocU** – Multimodal LLMs for Document Understanding  
-  _Funded by:_ MCIU/AEI/10.13039/501100011033 • **€240,875** (+ €125,500 PhD studentship)  
+  _Funded by:_ MCIU/AEI/10.13039/501100011033 (PID2023-146426NB-I00) • **€240,875** (+ €125,500 PhD studentship)  
   _Period:_ 2024–2027 • _PIs:_ D. Karatzas & E. Valveny • _Role:_ Core Researcher  
   Multimodal LLMs for large-scale, explainable, and privacy-preserving document understanding. [CVC project page](https://www.cvc.uab.es/projects/?id=8634)
 
