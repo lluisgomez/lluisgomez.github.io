@@ -15,6 +15,10 @@ permalink: /publications/
 “Revisiting Fusion for Low-Data Multimodal Adaptation”  
 *Accepted (to appear) Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027)*.
 
+**Lei Kang and Xuanshuo Fu and Yiming Xu and Andrey Barsky and Lluis Gomez and Ernest Valveny and Dimosthenis Karatzas** (2027).  
+“Aligning Decoder Attention with Human Fixations for Reading Comprehension”  
+*Accepted (to appear) Findings of the Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027)*.
+
 <div style="display: flex; align-items: center; margin: 2em 0;">
 <hr style="flex: 1; border: none; border-top: 1px solid #888;">
 <span style="padding: 0 1em; white-space: nowrap; font-weight: bold;">2026</span>
