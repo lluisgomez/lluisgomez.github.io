@@ -192,6 +192,11 @@ permalink: /projects/
   _Period:_ 2024–2027 • _PIs:_ D. Karatzas & E. Valveny • _Role:_ Core Researcher  
   Multimodal LLMs for large-scale, explainable, and privacy-preserving document understanding. [CVC project page](https://www.cvc.uab.es/projects/?id=8634)
 
+- **ELSA** – European Lighthouse on Secure and Safe AI  
+  _Funded by:_ European Union – Horizon Europe (101070617) • **€7,434,059** (CVC: €532,291)  
+  _Period:_ Sep 2022 – Aug 2026 • _Coordinator:_ CISPA Helmholtz Center for Information Security (28 partners) • _Role:_ Core Researcher  
+  European network of excellence reinforcing European leadership in safe and secure AI.
+
 - **READS** – Reading the Scene  
   _Funded by:_ Ministerio de Economía, Industria y Competitividad (TIN2017-89779P) • **€81,554**  
   _Period:_ 2018–2020 • _PIs:_ D. Karatzas & E. Valveny  
