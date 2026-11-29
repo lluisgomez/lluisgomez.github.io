@@ -9,14 +9,11 @@ permalink: /team/
 **Francesc Net Barnes**, **Sofia Llàcer Caro**  
 _PhD students_
 
-**Marc Artero Pons**  
+**Amelia Gómez Grabowska**  
 _MSc student_
 
-**Abril María Risso Matas**, **Mustapha El Aichouni**, **Amelia Gómez Grabowska**, **Cai Selvas Sala**  
-_Undergraduate interns_
-
-**Khaoula Benali**   
-_Visiting PhD student_ FSM, University Monastir (Tunisia).
+**Santi Martí**  
+_Undergraduate intern_
 
 ---
 
@@ -36,7 +33,14 @@ _Visiting PhD student_ FSM, University Monastir (Tunisia).
   _“Exploiting the Interplay between Visual and Textual Image Content for Scene Interpretation”_  
   PhD in Computer Science, UAB.
 
+- **Khaoula Benali**  
+  Visiting PhD student, FSM, University of Monastir (Tunisia).
+
 #### Master's Students
+
+- **Marc Artero Pons** (2025–26)  
+  _Re-Ranking Is Not Erasure: A Study of Subspace Interventions for CLIP Debiasing_  
+  Master's in Computer Vision, UAB.
 
 - **Saranne van der Linde** (2024–25)  
   _Decoding Emotions in Motion: Multimodal Emotion Recognition Tool for Migrant Videos_  
@@ -70,7 +74,19 @@ _Visiting PhD student_ FSM, University Monastir (Tunisia).
   _Creation of a Large-Scale Weakly-Annotated Dataset of Supermarket Grocery Products for Computer Vision_  
   Master's in Computer Engineering, UAB.
 
-#### Undergraduate Students
+#### Undergraduate Students and Interns
+
+- **Amelia Gómez Grabowska** (2025–26)  
+  Undergraduate internship.
+
+- **Mustapha El Aichouni** (2025–26)  
+  Bachelor's in Artificial Intelligence, UAB.
+
+- **Abril María Risso Matas** (2025–26)  
+  Bachelor's in Artificial Intelligence, UPC.
+
+- **Cai Selvas Sala** (2024–25)  
+  Bachelor's in Artificial Intelligence, UPC.
 
 - **Celia Cruz** (2022–23)  
   Bachelor's in Computational Mathematics and Data Analytics, UAB.

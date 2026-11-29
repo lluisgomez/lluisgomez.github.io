@@ -6,14 +6,21 @@ permalink: /publications/
 
 <div style="display: flex; align-items: center; margin: 2em 0;">
 <hr style="flex: 1; border: none; border-top: 1px solid #888;">
-<span style="padding: 0 1em; white-space: nowrap; font-weight: bold;">2026</span>
+<span style="padding: 0 1em; white-space: nowrap; font-weight: bold;">2027</span>
 <hr style="flex: 1; border: none; border-top: 1px solid #888;">
 </div>
 
 
-**Mustapha El Aichouni and Lei Kang and Lluis Gomez** (2026).  
+**Mustapha El Aichouni and Lei Kang and Lluis Gomez** (2027).  
 “Revisiting Fusion for Low-Data Multimodal Adaptation”  
 *Accepted (to appear) Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027)*.
+
+<div style="display: flex; align-items: center; margin: 2em 0;">
+<hr style="flex: 1; border: none; border-top: 1px solid #888;">
+<span style="padding: 0 1em; white-space: nowrap; font-weight: bold;">2026</span>
+<hr style="flex: 1; border: none; border-top: 1px solid #888;">
+</div>
+
 
 **Francesc Net, Adrià Molina, Sofia Llacer-Caro, Lluis Gomez** (2026).  
 “Revisiting how we access to historical archives: Auditing Gender Stereotypes and the Division of Labour in the Analysis of Historical Photography Collections”  

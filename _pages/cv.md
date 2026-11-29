@@ -69,12 +69,6 @@ Machine Learning, Computer Vision, Fairness & Ethics in AI, Digital Humanities.
 
 ---
 
-## Programming Skills
-**Languages**: C, C++, Python, Java, Objective-C, MATLAB, LATEX, Perl, PHP  
-**Frameworks**: PyTorch, TensorFlow, OpenCV, SciPy, Boost, Qt, GTK+
-
----
-
 ## Languages
 - Catalan, Spanish – Native  
 - English – C1 (TOEFL certified)  
