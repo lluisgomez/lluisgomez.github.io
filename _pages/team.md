@@ -33,7 +33,7 @@ _Undergraduate intern_
   _“Exploiting the Interplay between Visual and Textual Image Content for Scene Interpretation”_  
   PhD in Computer Science, UAB.
 
-- **Khaoula Benali**  
+- **Khaoula Benali** (2025)  
   Visiting PhD student, FSM, University of Monastir (Tunisia).
 
 #### Master's Students
@@ -77,7 +77,7 @@ _Undergraduate intern_
 #### Undergraduate Students and Interns
 
 - **Amelia Gómez Grabowska** (2025–26)  
-  Undergraduate internship.
+  Bachelor's in Artificial Intelligence, UAB.
 
 - **Mustapha El Aichouni** (2025–26)  
   Bachelor's in Artificial Intelligence, UAB.
