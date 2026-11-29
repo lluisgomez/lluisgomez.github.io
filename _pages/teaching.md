@@ -12,7 +12,7 @@ permalink: /teaching/
 
 - **Synthesis Project I**  
   _B.Sc. Artificial Intelligence_  
-  Project Tutor, UAB.
+  Project Tutor, UAB, 2024–present.
 
 - **M5 - Visual Recognition**  
   _M.Sc. Computer Vision_  
@@ -53,17 +53,3 @@ permalink: /teaching/
 - **43340 - Pattern Recognition**  
   _M.Sc. Computer Science_  
   Teaching Assistant, UAB, 2014–15.
-
----
-
-### 🎤 Invited Seminars
-
-- **Computer Vision**  
-  _M.Sc. Multimedia_  
-  Seminar, Universitat Politècnica de València (UPV), 2011.
-
-- **Computer Vision Seminar**  
-  BALTAN Laboratories, Eindhoven, 2009.
-
-- **Pure Data Real-Time Programming Seminar**  
-  Artfutura Festival, Barcelona, 2004.
