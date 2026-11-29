@@ -4,44 +4,16 @@ title: "Projects"
 permalink: /projects/
 ---
 
-## Current Projects
+## Projects as Principal Investigator
 
 <details>
   <summary>
-    <strong>MINGLE</strong> – Multi-agent Interactions, Norms, and Group Learning Environments (2027–2030)<br>
-    <strong>Funding:</strong> European Union – Horizon Europe (HORIZON-CL4-2026-05, RIA) &nbsp; | &nbsp;
-    <strong>Grant ID:</strong> 101341932 &nbsp; | &nbsp;
-    <strong>Budget:</strong> €18,990,168.75 (CVC: €614,750)<br>
-    <strong>Role:</strong> Research team member<br>
-    <em style="color: #007acc; cursor: pointer;">More info</em>
-  </summary>
-  <br>
-
-  <strong>Coordinated by:</strong> Fondazione Bruno Kessler (Italy), consortium of 30 partners<br>
-  <strong>CVC team:</strong> Dr. Joost van de Weijer (lead) • Dr. Dimosthenis Karatzas • Dr. Ernest Valveny • Dr. Alexandra Gómez-Villa • Dr. Lluis Gomez<br><br>
-
-  <strong>Objective:</strong><br>
-  MINGLE develops the theoretical and methodological foundations to understand, predict, and govern emergent behaviours in multi-agent AI systems, moving towards safe, accountable, and norm-compliant deployment of autonomous AI agents.<br><br>
-
-  <strong>CVC contribution:</strong><br>
-  – Memory-driven lifelong learning for AI agents<br>
-  – Benchmark integration for continual learning and memory in the MINGLE Hub living-lab platform<br><br>
-
-  <strong>Keywords:</strong> Multi-agent Systems, Emergent Behaviour, Social-norm Alignment, Theory of Mind, Continual Learning, Trustworthy AI<br><br>
-
-  <strong>Duration:</strong> 48 months, starting January 2027
-</details>
-
-<hr style="border: 0; border-top: 2px dotted #c9c9c9; margin: 1.25rem 0;">
-
-<details>
-  <summary>
-    <strong>InterVisions</strong> – Participatory AI for Intersectional Bias Auditing (2025–2026)  
-    <br>
+    <strong>InterVisions</strong> – Participatory AI for Intersectional Bias Auditing (2025–2026) <span style="background:#e6f4ea; color:#1e7e34; font-size:0.8em; padding:1px 6px; border-radius:4px;">Ongoing</span><br>
     <strong>Funding:</strong> EU – CERV &nbsp; | &nbsp; 
     <strong>Grant ID:</strong> 101214711 &nbsp; | &nbsp; 
-    <strong>Budget:</strong> €245,417.34  
-    <br><em style="color: #007acc; cursor: pointer;">More info</em>
+    <strong>Budget:</strong> €245,417.34<br>
+    <strong>Role:</strong> Co-PI (CVC)<br>
+    <em style="color: #007acc; cursor: pointer;">More info</em>
   </summary>
   <br>
 
@@ -70,36 +42,11 @@ permalink: /projects/
 
 <details>
   <summary>
-    <strong>MuDocU</strong> – Multimodal LLMs for Document Understanding (2024–2027)<br>
-    <strong>Funding:</strong> MCIU/AEI/10.13039/501100011033 (Spanish Ministry of Science, Innovation and Universities) &nbsp; | &nbsp;
-    <strong>Budget:</strong> €240,875 (+ €125,500 PhD studentship)<br>
-    <strong>Role:</strong> Research team member<br>
-    <em style="color: #007acc; cursor: pointer;">More info</em>
-  </summary>
-  <br>
-
-  <strong>Principal Investigators:</strong> Dr. Dimosthenis Karatzas and Dr. Ernest Valveny (CVC)<br>
-  <strong>External collaborators:</strong> Prof. C.V. Jawahar • Prof. Yiannis Patras • Prof. Mario Fritz • Prof. Antti Honkela<br><br>
-
-  <strong>Objective:</strong><br>
-  MuDocU aims at advancing basic research in the field of Document Analysis:<br>
-  – Research on Multimodal Large Language Models (MLLMs) for Document Understanding<br>
-  – Dealing with large-scale input (multi-page, multi-document, and large-size documents)<br>
-  – Explainable methods<br>
-  – Privacy guarantees with respect to sensitive information in the training data<br><br>
-
-  <strong>More Info:</strong>
-  <a href="https://www.cvc.uab.es/projects/?id=8634" target="_blank">CVC project page</a>
-</details>
-
-<hr style="border: 0; border-top: 2px dotted #c9c9c9; margin: 1.25rem 0;">
-
-<details>
-  <summary>
-    <strong>FairCLIP</strong> – Training a Fair CLIP Model with Hybrid Real and Synthetic Data (2024–2025)<br>
+    <strong>FairCLIP</strong> – Training a Fair CLIP Model with Hybrid Real and Synthetic Data (2024–2025) <span style="background:#eeeeee; color:#555; font-size:0.8em; padding:1px 6px; border-radius:4px;">Completed</span><br>
     <strong>Funding:</strong> EuroHPC AI & Data-Intensive Applications Access Call &nbsp; | &nbsp;
     <strong>Grant ID:</strong> EHPC-AI-2024A02-040 &nbsp; | &nbsp;
     <strong>Resources:</strong> 32,000 node hours on MareNostrum5<br>
+    <strong>Role:</strong> PI<br>
     <em style="color: #007acc; cursor: pointer;">More info</em>
   </summary>
   <br>
@@ -136,10 +83,11 @@ permalink: /projects/
 
 <details>
   <summary>
-    <strong>COELI-IA</strong> – From Text to Media: A Paradigm Shift in Cultural Heritage Management (2022–2024)<br>
+    <strong>COELI-IA</strong> – From Text to Media: A Paradigm Shift in Cultural Heritage Management (2022–2024) <span style="background:#eeeeee; color:#555; font-size:0.8em; padding:1px 6px; border-radius:4px;">Completed</span><br>
     <strong>Funding:</strong> ACCIÓ – INNOTEC 2021 (Catalan Government) &nbsp; | &nbsp;
     <strong>Grant ID:</strong> ACE034/21/000084 &nbsp; | &nbsp;
     <strong>Budget:</strong> €195,530.02 (grant: €144,542.99)<br>
+    <strong>Role:</strong> PI (CVC lead)<br>
     <em style="color: #007acc; cursor: pointer;">More info</em>
   </summary>
   <br>
@@ -161,9 +109,9 @@ permalink: /projects/
   – Nubilum SL share: €111,083.98 budget (56.81%), grant: €60,096.94<br><br>
 
   <strong>Team:</strong><br>
-  – Dr. Lluís Gómez (CVC Lead)  
-  – Pep Casals Pug (Nubilum Lead)
-  – Marc Folia Campos (Nubilum)  
+  – Dr. Lluís Gómez (CVC Lead)<br>
+  – Pep Casals Puig (Nubilum Lead)<br>
+  – Marc Folia Campos (Nubilum)<br>
   – Francesc Net Barnes (CVC research staff)<br><br>
 
   <strong>Keywords:</strong> Cultural Heritage, AI for Archives, Multimodal Indexing, Recommendation Systems, Computer Vision, NLP<br><br>
@@ -174,24 +122,75 @@ permalink: /projects/
   <a href="https://cvc.uab.cat" target="_blank">cvc.uab.cat</a>
 </details>
 
+<hr style="border: 0; border-top: 2px dotted #c9c9c9; margin: 1.25rem 0;">
+
+<details>
+  <summary>
+    <strong>ReadQA</strong> – Reading Systems for Visual Question Answering (2021–2023) <span style="background:#eeeeee; color:#555; font-size:0.8em; padding:1px 6px; border-radius:4px;">Completed</span><br>
+    <strong>Funding:</strong> Ministerio de Ciencia e Innovación &nbsp; | &nbsp;
+    <strong>Grant ID:</strong> PID2020-116298GB-I00 &nbsp; | &nbsp;
+    <strong>Budget:</strong> €89,419<br>
+    <strong>Role:</strong> Co-PI<br>
+    <em style="color: #007acc; cursor: pointer;">More info</em>
+  </summary>
+  <br>
+
+  <strong>Principal Investigators:</strong> Dr. Lluis Gomez and Dr. Dimosthenis Karatzas<br>
+  <strong>Period:</strong> January 2021 – December 2023<br><br>
+
+  <strong>Objective:</strong><br>
+  ReadQA aimed to improve scene-text-based Visual Question Answering systems using advanced multimodal models.
+</details>
+
+<hr style="border: 0; border-top: 2px dotted #c9c9c9; margin: 1.25rem 0;">
+
+<details>
+  <summary>
+    <strong>BeARS</strong> – Beyond Automatic Reading Systems (2020–2021) <span style="background:#eeeeee; color:#555; font-size:0.8em; padding:1px 6px; border-radius:4px;">Completed</span><br>
+    <strong>Funding:</strong> AGAUR (Catalan University and Research Agency) &nbsp; | &nbsp;
+    <strong>Budget:</strong> €97,000<br>
+    <strong>Role:</strong> Co-PI<br>
+    <em style="color: #007acc; cursor: pointer;">More info</em>
+  </summary>
+  <br>
+
+  <strong>Principal Investigators:</strong> Dr. Marçal Rusiñol and Dr. Lluis Gomez<br><br>
+
+  <strong>Objective:</strong><br>
+  BeARS focused on broadening the capabilities of reading systems beyond OCR.
+</details>
+
+<hr style="border: 0; border-top: 2px dotted #c9c9c9; margin: 1.25rem 0;">
+
+<details>
+  <summary>
+    <strong>DeepPhotoArchive</strong> (2018–2020) <span style="background:#eeeeee; color:#555; font-size:0.8em; padding:1px 6px; border-radius:4px;">Completed</span><br>
+    <strong>Funding:</strong> TECNIOspring PLUS (H2020 Marie Skłodowska-Curie COFUND) / ACCIÓ &nbsp; | &nbsp;
+    <strong>Budget:</strong> €113,339<br>
+    <strong>Role:</strong> PI<br>
+    <em style="color: #007acc; cursor: pointer;">More info</em>
+  </summary>
+  <br>
+
+  <strong>Principal Investigator:</strong> Dr. Lluis Gomez<br><br>
+
+  <strong>Objective:</strong><br>
+  DeepPhotoArchive applied deep learning to build semantic search engines for photo archives.
+</details>
+
 <br>
 
-## Past Projects
+## Projects as Research Team Member
 
-- **ReadQA** – Reading systems for Visual Question Answering  
-  _Funded by:_ Ministerio de Ciencia e Innovación (PID2020-116298GB-I00) • **€89,419**  
-  _Period:_ Jan 2021 – Dec 2023 • _PIs:_ Lluis Gomez & Dimosthenis Karatzas  
-  Aimed to improve scene-text-based VQA systems using advanced multimodal models.
+- **MINGLE** – Multi-agent Interactions, Norms, and Group Learning Environments  
+  _Funded by:_ European Union – Horizon Europe (101341932) • **€18,990,169** (CVC: €614,750)  
+  _Period:_ Jan 2027 – Dec 2030 • _Coordinator:_ Fondazione Bruno Kessler (30 partners) • _CVC lead:_ J. van de Weijer • _Role:_ Core Researcher  
+  Foundations to understand, predict, and govern emergent behaviours in multi-agent AI systems; CVC contributes memory-driven lifelong learning and continual-learning benchmarks.
 
-- **BeARS** – Beyond Automatic Reading Systems  
-  _Funded by:_ AGAUR (Catalan University and Research Agency) • **€97,000**  
-  _Period:_ 2020–2021 • _PIs:_ M. Russiñol & Lluis Gomez  
-  Focused on broadening the capabilities of reading systems beyond OCR.
-
-- **DeepPhotoArchive**  
-  _Funded by:_ TECNIOspring PLUS / H2020 MSCA / ACCIÓ • **€113,339**  
-  _Period:_ 2018–2020 • _PI:_ Lluis Gomez  
-  Applied deep learning to build semantic search engines for photo archives.
+- **MuDocU** – Multimodal LLMs for Document Understanding  
+  _Funded by:_ MCIU/AEI/10.13039/501100011033 • **€240,875** (+ €125,500 PhD studentship)  
+  _Period:_ 2024–2027 • _PIs:_ D. Karatzas & E. Valveny • _Role:_ Core Researcher  
+  Multimodal LLMs for large-scale, explainable, and privacy-preserving document understanding. [CVC project page](https://www.cvc.uab.es/projects/?id=8634)
 
 - **READS** – Reading the Scene  
   _Funded by:_ Ministerio de Economía, Industria y Competitividad (TIN2017-89779P) • **€81,554**  
@@ -200,7 +199,7 @@ permalink: /projects/
 
 - **Semantic Search in Digital Newspaper Libraries**  
   _Funded by:_ Fundación BBVA • **€74,526**  
-  _Period:_ 2018–2019 • _PI:_ M. Russiñol • _Role:_ Core Researcher  
+  _Period:_ 2018–2019 • _PI:_ M. Rusiñol • _Role:_ Core Researcher  
   Developed multimodal search tools for historical digital newspapers.
 
 - **RAW** – Reading in the Wild  
@@ -222,4 +221,3 @@ permalink: /projects/
   _Funded by:_ Ministerio de Ciencia e Innovación (TIN2008-04998) • **€49,610**  
   _Period:_ 2009–2011 • _PI:_ D. Karatzas • _Role:_ Core Researcher  
   Focused on perceptually motivated scene text modeling and reading.
-
