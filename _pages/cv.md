@@ -26,7 +26,7 @@ March 2022 – Present
 ---
 
 ## Research Interests
-Machine Learning, Computer Vision, Responsible AI (bias, fairness and privacy in multimodal models), Document Analysis, and Digital Humanities.
+Machine Learning, Computer Vision, Responsible AI (bias, fairness and privacy in multimodal models), and Digital Humanities.
 
 ---
 
@@ -42,9 +42,9 @@ Machine Learning, Computer Vision, Responsible AI (bias, fairness and privacy in
 - **Ramón y Cajal Research Fellow**, UAB & CVC (2022–present)  
 - **Postdoctoral Researcher**, Computer Vision Center (2020–2022)  
 - **Visiting Researcher**, Osaka Prefecture University, Japan (2018–2022)  
-- **TECNIOspring+ Postdoctoral Fellow (Marie Skłodowska-Curie COFUND)**, CVC & MICC, University of Florence (2018–2020)  
+- **TECNIOspring+ Postdoctoral Fellow (Marie Skłodowska-Curie COFUND)**, MICC, University of Florence & CVC (2018–2020)  
 - **Postdoctoral Researcher**, Computer Vision Center (2016–2018)  
-- **Research and Teaching Assistant**, CVC – UAB (2011–2016)  
+- **Ph.D. Student**, CVC – UAB (2011–2016)  
 - **Software developer** in industry: Hangar.org, Pangea.org, Drac Telemàtic, Steria (1999–2011)
 
 ---
